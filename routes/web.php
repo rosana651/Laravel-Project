@@ -8,7 +8,7 @@ Route::get('/', function () {
     return view('workspace/index');
 });
 
-Route::get('/', [PurchaseSaleLogController::class, 'index']);
+Route::get('/', [PurchaseSaleLogController::class, 'index'])->name('purchaseSaleLog.index');
 Route::post('/', [PurchaseSaleLogController::class, 'store'])->name('purchaseSaleLog.store');
 
 Route::get('/dashboard/import', [PurchaseSaleLogCsvController::class, 'show']);
